@@ -1,0 +1,63 @@
+
+# ====================================
+# EECS 6320 - Skin Classifier Project
+# ====================================
+
+# Dataset files
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Dermatology images
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.webp
+
+# Trained models and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.hdf5
+*.safetensors
+*.onnx
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+token.json
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Experiment outputs
+outputs/
+checkpoints/
+wandb/
+runs/
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
