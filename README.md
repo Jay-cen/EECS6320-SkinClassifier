@@ -52,6 +52,7 @@ Results from different classification tasks are not directly comparable.
 The project uses cleaned Fitzpatrick17k-C data.
 
 Dataset files and trained checkpoints are stored in the group's authorized shared Google Drive folder, not in GitHub.
+[Shared Google Drive](https://drive.google.com/drive/folders/1OesLLCKN0pk2ud0UNqRINMFTxkVkd6VR?usp=share_link)
 
 Expected folders in Google Drive:
 
